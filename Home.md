@@ -2,7 +2,9 @@
 
 This student-project is currently being carried out at Kamag Transport Technik, Ulm as a part of my masters program of Commercial Vehicle Technology at the University of Kaiserslautern. The project is an implementation of [Mask R-CNN](https://arxiv.org/abs/1703.06870) on Python 3, Keras, and TensorFlow. The source code is forked from [matterport/Mask_RCNN](https://github.com/matterport/Mask_RCNN). The model generates bounding boxes and segmentation masks for each instance of an object in the image. It's based on Feature Pyramid Network (FPN) and a ResNet101 backbone. We have trained the model on our custom dataset of swapbodies. Later we have used the generated mask to approximate the edges of the swapbody using [Ramer-Douglas-Peucker Algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) and [Hough Transformation](https://en.wikipedia.org/wiki/Hough_transform).
 
-![Instance Segmentation and edge approximation](assets/final.gif)
+![Instance Segmentation and edge approximation](https://github.com/raisulzaeem/Mask_RCNN/tree/master/assets/final.gif)
+
+
 
 The repository includes:
 * Source code of Mask R-CNN built on FPN and ResNet101.
