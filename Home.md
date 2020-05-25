@@ -2,7 +2,7 @@
 
 This student-project is currently being carried out at Kamag Transport Technik, Ulm as a part of my masters program of Commercial Vehicle Technology at the University of Kaiserslautern. The project is an implementation of [Mask R-CNN](https://arxiv.org/abs/1703.06870) on Python 3, Keras, and TensorFlow. The source code is forked from [matterport/Mask_RCNN](https://github.com/matterport/Mask_RCNN). The model generates bounding boxes and segmentation masks for each instance of an object in the image. It's based on Feature Pyramid Network (FPN) and a ResNet101 backbone. We have trained the model on our custom dataset of swapbodies. Later we have used the generated mask to approximate the edges of the swapbody using [Ramer-Douglas-Peucker Algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) and [Hough Transformation](https://en.wikipedia.org/wiki/Hough_transform).
 
-![Instance Segmentation and edge approximation](https://github.com/raisulzaeem/Mask_RCNN/tree/master/assets/final.gif)
+![Instance Segmentation and edge approximation](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/final.gif?raw=true)
 
 
 
@@ -15,7 +15,7 @@ The repository includes:
 
 To create the dataset we have captured about 2500 swapbody images from different distances at different angles. Among them we have selected 600 images and annotated them into two classes(1.back & 2.side) using Labelme.
 
-![Labeled Images](assets/132.jpg)
+![Labeled Images](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/132.jpg?raw=true)
 
 ## Training and Inference
 
@@ -31,7 +31,7 @@ In order to get the exact edges, we separated the detected masks and obtained co
 
 <img src="assets/contour2polyline.png" width="425"/> <img src="assets/contour2polylines.png" width="425"/> 
 
-![Mask2polyline](assets/20191203T1117_w136.png)
+![Mask2polyline](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/20191203T1117_w136.png?raw=true)
 
 ## Edge Approximation from Hough Transformation
 
