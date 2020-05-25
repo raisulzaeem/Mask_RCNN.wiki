@@ -27,7 +27,7 @@ We have trained the model on our swapbody dataset. After training we have implem
 
 In order to get the exact edges, we separated the detected masks and obtained contours from the masks. And then from the contour we obtained the polylines using the [Ramer-Douglas-Peucker](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) algorithm.
 
-![Ramer-Douglas_Peucker](assets/RDP,_varying_epsilon.gif)
+![Ramer-Douglas_Peucker](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/RDP,_varying_epsilon.gif?raw=true)
 
 <img src="assets/contour2polyline.png" width="425"/> <img src="assets/contour2polylines.png" width="425"/> 
 
@@ -37,13 +37,13 @@ In order to get the exact edges, we separated the detected masks and obtained co
 
 Based on the detected masks, we cropped the images to get the individual swapbody faces. Later we obtained binary images using histogram equalization and threshold. On the binary image we have applied hough transformation to get the prominent lines. 
 
-![Hough_Line](assets/Mask2_with_hough.png)
+![Hough_Line](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/Mask2_with_hough.png?raw=true)
 
 At the end with the help of the polygon corner points we took the nearest lines to approximate the swapbody edges.
 
-![Edge Approximation](assets/20200109T1130_w0229.png)
+![Edge Approximation](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/20200109T1130_w0229.png?raw=true)
 
-![Final](assets/20200109T1128_w0229.png)
+![Final](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/20200109T1128_w0229.png?raw=true)
 
 ## Next Challenge
 
