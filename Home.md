@@ -59,16 +59,6 @@ Given that the four corner points of the back wall of the swapbody are known, wi
 
 3D object detection or pose estimation from a 2D image is generally an ill posed problem. However, with strong prior information such as the dimensions of the object and under certain condition, it is possible to estimate the pose of the swapbody. In our case, camera intrinsics are known. The dimension of the swapbody is also known. Let’s assume the principal axis of the camera is horizontal and hence no rotation around x and z axis. If we consider the top right corner as our center of the world coordinate system and the swapbody edges as the axis of the coordinate system, we can represent the projection of any points of the swapbody to the image with the following representation:
 
-\begin{align*}
-    \omega\begin{bmatrix}x_p\\y_p\\1\end{bmatrix} = K \begin{bmatrix}\cos{\theta} & 0 & \sin{\theta} & t_x \\0 & 1 & 0 & t_y\\-\sin{\theta} & 0 & \cos{\theta} & t_z\end{bmatrix} \begin{bmatrix}X\\Y\\Z\\1\end{bmatrix} 
-\end{align*}
+![Projection representation](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/projection%20formula.png?raw=true)
 
-Where $K$ is the internal matrix, $\theta$ is the egocentric orientation of the vehicle, $(t_x, t_y, t_z)$ is the position of the world coordinate system with respect to the camera coordinate system. $(X,Y,Z)$ is any point on world coordinate system and $(x_p,y_p)$ is the corresponding point in the image. Let’s denote the swapbody height as $H$, width as $W$. Then the coordinate points for four corners of the swapbody back side are as following:
-
-$$
-(X,Y,Z) &= (0,0,0)\\
-(X,Y,Z) &= (W,0,0)\\
-(X,Y,Z) &= (W,H,0)\\
-(X,Y,Z) &= (0,H,0)$$
-
-$$\int_\Omega \nabla u \cdot \nabla v~dx = \int_\Omega fv~dx$$
+Where $K$ is the internal matrix, $\theta$ is the egocentric orientation of the vehicle, $(t_x, t_y, t_z)$ is the position of the world coordinate system with respect to the camera coordinate system. $(X,Y,Z)$ is any point on world coordinate system and $(x_p,y_p)$ is the corresponding point in the image. Let’s denote the swapbody height as $H$, width as $W$.
