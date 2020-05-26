@@ -20,8 +20,10 @@ To create the dataset we have captured about 2500 swapbody images from different
 ## Training and Inference
 
 We have trained the model on our swapbody dataset. After training we have implemented the trained model to get the masks for the swapbodies from our test images. The model is detecting the swapbody sides accurately and providing segmented image instances as masks. Although the masks provide give us the pixelwise location the containers faces, it is not really convenient to use the masks directly to obtain the exact edges.
-
-<img src="assets/Figure_1.png" width="425"/> <img src="assets/20191203T1116_w136.png" width="425"/> 
+<p float="left">
+<img src="https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/Figure_1.png?raw=true" width="425"/> 
+<img src="https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/20191203T1116_w136.png?raw=true" width="425"/> 
+</p>
 
 ## Polygon approximation from the detected mask
 
