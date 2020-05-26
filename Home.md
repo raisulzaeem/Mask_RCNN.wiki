@@ -54,7 +54,6 @@ At the end with the help of the polygon corner points we took the nearest lines 
 ![Final](https://github.com/raisulzaeem/Mask_RCNN/blob/master/assets/20200109T1128_w0229.png?raw=true)
 
 ## Pose Estimation
-Given that the four corner points of the back wall of the swapbody are known, with the help of the camera intrinsics and swapbody dimensions, the pose of the swapbody is calculated with inverse projeciton. The pose describes both the local and global orientation of the swapbody. To validate the detection of the swapbody, we re-projected the swapbody with the detected pose to the image and compared with the original image.
 
 
 3D object detection or pose estimation from a 2D image is generally an ill posed problem. However, with strong prior information such as the dimensions of the object and under certain condition, it is possible to estimate the pose of the swapbody. In our case, camera intrinsics are known. The dimension of the swapbody is also known. Let’s assume the principal axis of the camera is horizontal and hence no rotation around x and z axis. If we consider the top right corner as our center of the world coordinate system and the swapbody edges as the axis of the coordinate system, we can represent the projection of any points of the swapbody to the image with the following representation:
