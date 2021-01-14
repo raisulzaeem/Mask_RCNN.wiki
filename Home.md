@@ -1,4 +1,4 @@
-# Mask R-CNN for Swapbody Detection and Edge Approximation
+#Swapbody Detection, Edge Approximation and Pose detection
 
 This student-project has been carried out at Kamag Transport Technik, Ulm as a part of my masters program of Commercial Vehicle Technology at the University of Kaiserslautern. The project is an implementation of [Mask R-CNN](https://arxiv.org/abs/1703.06870) on Python 3, Keras, and TensorFlow. The source code is forked from [matterport/Mask_RCNN](https://github.com/matterport/Mask_RCNN). The model generates bounding boxes and segmentation masks for each instance of an object in the image. The backbone of the model is Resnet101 with Feature Pyramid Network. We have trained the model on our custom dataset of containers/swapbodies. We have used the generated masks to approximate the edges of the swapbody using [Ramer-Douglas-Peucker Algorithm](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) and [Hough Transformation](https://en.wikipedia.org/wiki/Hough_transform). Later we extended the work to estimate the pose from the corresponding points and geometrical constraints.
 <p align="middle">
